@@ -1,6 +1,6 @@
 # scarf-js
 
-![](https://github.com/scarf-sh/scarf-js/workflows/CI/badge.svg)
+[![CI on master](https://github.com/scarf-sh/scarf-js/actions/workflows/main.yml/badge.svg?branch=master)](https://github.com/scarf-sh/scarf-js/actions/workflows/main.yml?query=branch%3Amaster)
 [![npm version](https://badge.fury.io/js/%40scarf%2Fscarf.svg)](https://badge.fury.io/js/%40scarf%2Fscarf)
 <a href="https://www.npmjs.com/package/@scarf/scarf">![](https://img.shields.io/npm/dw/@scarf/scarf)</a>
 <img referrerpolicy="no-referrer-when-downgrade" src="https://static.scarf.sh/a.png?x-pxid=fc72d03c-c3a2-4736-b243-10eeff839778" />
